@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="300.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.amorasents.controller.MainController">
+   <children>
+      <MenuBar prefHeight="26.0" prefWidth="600.0">
+        <menus>
+          <Menu mnemonicParsing="false" text="Administrar">
+            <items>
+              <MenuItem fx:id="itemAdministrarPerfumes" mnemonicParsing="false" text="Perfumes" />
+              <MenuItem fx:id="itemAdministrarProveedores" mnemonicParsing="false" text="Proveedores" />
+            </items>
+          </Menu>
+          <Menu mnemonicParsing="false" text="Salir">
+            <items>
+              <MenuItem fx:id="itemCerrarSesion" mnemonicParsing="false" text="Cerrar Sesion" />
+            </items>
+          </Menu>
+        </menus>
+      </MenuBar>
+      <Label layoutX="40.0" layoutY="110.0" style="-fx-font-weight: bold; -fx-text-fill: #4A148C;" text="Amora Sents — Tienda de Perfumes">
+         <font>
+            <Font size="26.0" />
+         </font>
+      </Label>
+      <Label layoutX="40.0" layoutY="155.0" text="Use el menú Administrar para abrir Perfumes o Proveedores.">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1100.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.amorasents.controller.PerfumesController">
+    <children>
+        <AnchorPane prefHeight="70.0" prefWidth="1100.0" style="-fx-background-color: #4A148C;">
+            <children>
+                <Label layoutX="24.0" layoutY="10.0" style="-fx-text-fill: white; -fx-font-weight: bold;" text="AMORA SENTS — PERFUMES">
+                    <font>
+                        <Font size="20.0" />
+                    </font>
+                </Label>
+                <Label layoutX="24.0" layoutY="38.0" style="-fx-text-fill: white;" text="Registro, inventario, precio de venta y ganancia estimada">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+
+        <!-- Fila 1 -->
+        <Label layoutX="24.0" layoutY="94.0" style="-fx-font-weight: bold;" text="Tipo:" />
+        <ComboBox fx:id="cmbTipo" layoutX="130.0" layoutY="90.0" prefWidth="170.0" promptText="Seleccione..." />
+        <Label layoutX="340.0" layoutY="94.0" style="-fx-font-weight: bold;" text="Código:" />
+        <TextField fx:id="txtCodigo" layoutX="440.0" layoutY="90.0" prefWidth="170.0" promptText="PER001 / DUP002" />
+        <Label layoutX="650.0" layoutY="94.0" style="-fx-font-weight: bold;" text="Proveedor:" />
+        <ComboBox fx:id="cmbProveedor" layoutX="750.0" layoutY="90.0" prefWidth="320.0" promptText="Seleccione..." />
+
+        <!-- Fila 2 -->
+        <Label layoutX="24.0" layoutY="132.0" style="-fx-font-weight: bold;" text="Nombre:" />
+        <TextField fx:id="txtNombre" layoutX="130.0" layoutY="128.0" prefWidth="170.0" />
+        <Label layoutX="340.0" layoutY="132.0" style="-fx-font-weight: bold;" text="Marca:" />
+        <TextField fx:id="txtMarca" layoutX="440.0" layoutY="128.0" prefWidth="170.0" />
+        <Label layoutX="650.0" layoutY="132.0" style="-fx-font-weight: bold;" text="Precio compra $:" />
+        <TextField fx:id="txtPrecioCompra" layoutX="750.0" layoutY="128.0" prefWidth="170.0" promptText="35000" />
+
+        <!-- Fila 3 (ml y stock con Spinner) -->
+        <Label layoutX="24.0" layoutY="170.0" style="-fx-font-weight: bold;" text="Tamaño (ml):" />
+        <Spinner fx:id="spnMl" layoutX="130.0" layoutY="166.0" prefWidth="110.0" />
+        <Label layoutX="340.0" layoutY="170.0" style="-fx-font-weight: bold;" text="Stock:" />
+        <Spinner fx:id="spnStock" layoutX="440.0" layoutY="166.0" prefWidth="110.0" />
+
+        <!-- Datos propios: Original -->
+        <Label layoutX="24.0" layoutY="208.0" style="-fx-font-weight: bold;" text="País origen:" />
+        <TextField fx:id="txtPais" layoutX="130.0" layoutY="204.0" prefWidth="170.0" promptText="Solo Original" />
+        <Label layoutX="340.0" layoutY="208.0" style="-fx-font-weight: bold;" text="Casa perfumista:" />
+        <TextField fx:id="txtCasa" layoutX="440.0" layoutY="204.0" prefWidth="170.0" promptText="Solo Original" />
+
+        <!-- Datos propios: Dupe -->
+        <Label layoutX="24.0" layoutY="246.0" style="-fx-font-weight: bold;" text="Marca inspir.:" />
+        <TextField fx:id="txtMarcaInspiracion" layoutX="130.0" layoutY="242.0" prefWidth="170.0" promptText="Solo Dupe" />
+        <Label layoutX="340.0" layoutY="246.0" style="-fx-font-weight: bold;" text="Fragancia inspir.:" />
+        <TextField fx:id="txtFragancia" layoutX="440.0" layoutY="242.0" prefWidth="170.0" promptText="Solo Dupe" />
+        <Label layoutX="650.0" layoutY="246.0" style="-fx-font-weight: bold;" text="Familia olfativa:" />
+        <ComboBox fx:id="cmbFamilia" layoutX="750.0" layoutY="242.0" prefWidth="170.0" promptText="Solo Dupe" />
+
+        <!-- Botones -->
+        <Button fx:id="btnCrear" layoutX="24.0" layoutY="286.0" prefHeight="32.0" prefWidth="110.0" style="-fx-background-color: GREEN; -fx-text-fill: white; -fx-font-weight: bold;" text="CREAR" />
+        <Button fx:id="btnEditar" layoutX="146.0" layoutY="286.0" prefHeight="32.0" prefWidth="110.0" style="-fx-background-color: #1E90FF; -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+        <Button fx:id="btnDescontinuar" layoutX="268.0" layoutY="286.0" prefHeight="32.0" prefWidth="130.0" style="-fx-background-color: #EF6C00; -fx-text-fill: white; -fx-font-weight: bold;" text="DESCONTINUAR" />
+        <Button fx:id="btnEliminar" layoutX="410.0" layoutY="286.0" prefHeight="32.0" prefWidth="110.0" style="-fx-background-color: RED; -fx-text-fill: white; -fx-font-weight: bold;" text="ELIMINAR" />
+        <Button fx:id="btnLimpiar" layoutX="532.0" layoutY="286.0" prefHeight="32.0" prefWidth="110.0" style="-fx-background-color: #708090; -fx-text-fill: white; -fx-font-weight: bold;" text="LIMPIAR" />
+
+        <!-- Área de mensajes -->
+        <Label fx:id="lblMensaje" layoutX="24.0" layoutY="328.0" prefHeight="30.0" prefWidth="1052.0" wrapText="true" />
+
+        <!-- Búsqueda por código -->
+        <Label layoutX="24.0" layoutY="374.0" style="-fx-font-weight: bold;" text="Código a buscar:" />
+        <TextField fx:id="txtBuscar" layoutX="150.0" layoutY="370.0" prefWidth="200.0" promptText="PER001" />
+        <Button fx:id="btnBuscar" layoutX="362.0" layoutY="368.0" prefHeight="28.0" prefWidth="100.0" style="-fx-background-color: #4A148C; -fx-text-fill: white; -fx-font-weight: bold;" text="BUSCAR" />
+
+        <!-- Tabla -->
+        <TableView fx:id="tblPerfumes" layoutX="24.0" layoutY="410.0" prefHeight="272.0" prefWidth="1052.0">
+            <columns>
+                <TableColumn fx:id="colCodigo" prefWidth="75.0" text="CÓDIGO" />
+                <TableColumn fx:id="colTipo" prefWidth="75.0" text="TIPO" />
+                <TableColumn fx:id="colNombre" prefWidth="140.0" text="NOMBRE" />
+                <TableColumn fx:id="colMarca" prefWidth="110.0" text="MARCA" />
+                <TableColumn fx:id="colMl" prefWidth="60.0" text="ML" />
+                <TableColumn fx:id="colCompra" prefWidth="90.0" text="P. COMPRA" />
+                <TableColumn fx:id="colDescuento" prefWidth="65.0" text="DSCTO" />
+                <TableColumn fx:id="colVenta" prefWidth="90.0" text="P. VENTA" />
+                <TableColumn fx:id="colGanancia" prefWidth="90.0" text="GANANCIA" />
+                <TableColumn fx:id="colStock" prefWidth="55.0" text="STOCK" />
+                <TableColumn fx:id="colEstado" prefWidth="100.0" text="ESTADO" />
+                <TableColumn fx:id="colProveedor" prefWidth="102.0" text="PROVEEDOR" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

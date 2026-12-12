@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="540.0" prefWidth="720.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.amorasents.controller.ProveedoresController">
+    <children>
+        <AnchorPane prefHeight="70.0" prefWidth="720.0" style="-fx-background-color: #4A148C;">
+            <children>
+                <Label layoutX="24.0" layoutY="10.0" style="-fx-text-fill: white; -fx-font-weight: bold;" text="AMORA SENTS — PROVEEDORES">
+                    <font>
+                        <Font size="20.0" />
+                    </font>
+                </Label>
+                <Label layoutX="24.0" layoutY="38.0" style="-fx-text-fill: white;" text="Registro, consulta y mantenimiento de proveedores">
+                    <font>
+                        <Font size="14.0" />
+                    </font>
+                </Label>
+            </children>
+        </AnchorPane>
+
+        <Label layoutX="24.0" layoutY="94.0" style="-fx-font-weight: bold;" text="RUT:" />
+        <TextField fx:id="txtRut" layoutX="130.0" layoutY="90.0" prefWidth="170.0" promptText="12345678-9" />
+        <Label layoutX="340.0" layoutY="94.0" style="-fx-font-weight: bold;" text="Teléfono:" />
+        <TextField fx:id="txtTelefono" layoutX="420.0" layoutY="90.0" prefWidth="170.0" promptText="9 dígitos" />
+        <Label layoutX="24.0" layoutY="132.0" style="-fx-font-weight: bold;" text="Empresa:" />
+        <TextField fx:id="txtNombre" layoutX="130.0" layoutY="128.0" prefWidth="460.0" />
+
+        <Button fx:id="btnCrear" layoutX="24.0" layoutY="176.0" prefHeight="32.0" prefWidth="100.0" style="-fx-background-color: GREEN; -fx-text-fill: white; -fx-font-weight: bold;" text="CREAR" />
+        <Button fx:id="btnEditar" layoutX="136.0" layoutY="176.0" prefHeight="32.0" prefWidth="100.0" style="-fx-background-color: #1E90FF; -fx-text-fill: white; -fx-font-weight: bold;" text="EDITAR" />
+        <Button fx:id="btnEliminar" layoutX="248.0" layoutY="176.0" prefHeight="32.0" prefWidth="100.0" style="-fx-background-color: RED; -fx-text-fill: white; -fx-font-weight: bold;" text="ELIMINAR" />
+        <Button fx:id="btnLimpiar" layoutX="360.0" layoutY="176.0" prefHeight="32.0" prefWidth="100.0" style="-fx-background-color: #708090; -fx-text-fill: white; -fx-font-weight: bold;" text="LIMPIAR" />
+
+        <Label fx:id="lblMensaje" layoutX="24.0" layoutY="220.0" prefHeight="30.0" prefWidth="672.0" wrapText="true" />
+
+        <Label layoutX="24.0" layoutY="266.0" style="-fx-font-weight: bold;" text="RUT a buscar:" />
+        <TextField fx:id="txtBuscar" layoutX="130.0" layoutY="262.0" prefWidth="200.0" promptText="12345678-9" />
+        <Button fx:id="btnBuscar" layoutX="342.0" layoutY="260.0" prefHeight="28.0" prefWidth="100.0" style="-fx-background-color: #4A148C; -fx-text-fill: white; -fx-font-weight: bold;" text="BUSCAR" />
+
+        <TableView fx:id="tblProveedores" layoutX="24.0" layoutY="302.0" prefHeight="218.0" prefWidth="672.0">
+            <columns>
+                <TableColumn fx:id="colRut" prefWidth="140.0" text="RUT" />
+                <TableColumn fx:id="colNombre" prefWidth="380.0" text="EMPRESA" />
+                <TableColumn fx:id="colTelefono" prefWidth="150.0" text="TELÉFONO" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>
